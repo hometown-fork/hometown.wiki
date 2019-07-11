@@ -1,0 +1,1 @@
+Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
