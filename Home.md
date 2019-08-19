@@ -6,4 +6,6 @@ Hometown is launching with a few key differences from Mastodon.
 - [In-line reading of full articles](https://github.com/hometown-fork/hometown/wiki/More-content-types) behind a cut for length
 - [Exclusive lists](https://github.com/hometown-fork/hometown/wiki/Exclusive-lists) which let you follow accounts without them clogging up your home timeline
 
+# Installing
+
 Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
