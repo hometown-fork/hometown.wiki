@@ -8,4 +8,4 @@ Hometown is launching with a few key differences from Mastodon.
 
 # Installing
 
-Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
+You can find the latest Hometown release on [our releases page](https://github.com/hometown-fork/hometown/releases/). Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
