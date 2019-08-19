@@ -1,6 +1,6 @@
 __Hometown__ is a light weight fork of Mastodon. This fork is based on the principle of: minimum code change for maximum user experience change.
 
-Hometown is launching with a few key differences from Mastodon.
+[Hometown v1.0.0](https://github.com/hometown-fork/hometown/releases/tag/v1.0.0%2B2.9.3) is launching with a few key differences from Mastodon.
 
 - [Local only posting](https://github.com/hometown-fork/hometown/wiki/Local-only-posting) (aka posts that never federate)
 - [In-line reading of full articles](https://github.com/hometown-fork/hometown/wiki/More-content-types) behind a cut for length
