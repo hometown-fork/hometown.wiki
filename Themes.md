@@ -1,4 +1,4 @@
-Hometown comes with some nice custom themes!
+Hometown comes with some nice custom themes! These are in addition to the default ones that Mastodon provides.
 
 # Fairy Floss
 
