@@ -5,7 +5,7 @@ __Hometown__ is a light weight fork of Mastodon. This fork is based on the princ
 - [Local only posting](https://github.com/hometown-fork/hometown/wiki/Local-only-posting) (aka posts that never federate)
 - [In-line reading of full articles](https://github.com/hometown-fork/hometown/wiki/More-content-types) behind a cut for length
 - [Exclusive lists](https://github.com/hometown-fork/hometown/wiki/Exclusive-lists) which let you follow accounts without them clogging up your home timeline
-- [Themes](https://github.com/hometown-fork/hometown/wiki/Exclusive-lists) of a pastel variety!
+- [Themes](https://github.com/hometown-fork/Hometown/wiki/Themes) of a pastel variety!
 
 For more information, check out our README on our [Github repository landing page](https://github.com/hometown-fork/hometown).
 
