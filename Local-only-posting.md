@@ -22,6 +22,8 @@ A local-only post will appear in your timeline with the broken chain icon on it:
 
 <img src="https://tinysubversions.com/pics/hometown-local-2.png" alt="Screenshot of the home timeline with a local post on it bearing the 'broken chain' icon.">
 
+&nbsp;
+
 In your Preferences menu, under "Other", there is an option that says "__Allow my toots to reach other instances by default__". This is checked by default, which means your posts are normally federated if you don't touch any of the per-post settings. If you uncheck this, then your posts are normally local and you must make an effort to federate your content on each post using the per-post toggle shown above.
 
 ### Note on 3rd party apps
