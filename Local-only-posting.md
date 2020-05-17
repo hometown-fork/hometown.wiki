@@ -16,6 +16,8 @@ There is a new icon next to the CW dropdown that looks like a chain link, either
 
 <img src="https://tinysubversions.com/pics/hometown-local.png" alt="Screenshot of someone clicking the 'link' icon on the compose interface, with a drop down that offers 'federated' and 'local-only' options.">
 
+&nbsp;
+
 A local-only post will appear in your timeline with the broken chain icon on it:
 
 <img src="https://tinysubversions.com/pics/hometown-local-2.png" alt="Screenshot of the home timeline with a local post on it bearing the 'broken chain' icon.">
