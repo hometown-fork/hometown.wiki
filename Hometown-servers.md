@@ -1,3 +1,5 @@
+What follows is a non-exhaustive list of servers running Hometown.
+
 | Server | Description from About page | Accepting new users?
 | --- | --- | --- |
 | [dads.cool](https://dads.cool/about/more) | dads.cool is a Mastodon instance for dads | yes (with review)
