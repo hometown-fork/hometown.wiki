@@ -19,7 +19,7 @@ The output should be:
 Next, add the Hometown Github repo as a remote called `hometown` and make a branch off of `v3.1.4` for your new modified installation. Then, switch to that new branch, which right now is identical to 3.1.4.
 
 ```bash
-git remote add hometown git@github.com:hometown-fork/mastodon.git
+git remote add hometown git@github.com:hometown-fork/hometown.git
 git branch hometown-v1.0.4+3.1.4
 git checkout hometown-v1.0.4+3.1.4
 ```
