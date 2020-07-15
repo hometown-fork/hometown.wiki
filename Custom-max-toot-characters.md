@@ -1,4 +1,4 @@
-Hometown allows you to specify a different max toot characters than the original 500 characters limit in Mastodon.
+Hometown (v1.0.5 and higher) allows you to specify a different max toot characters than the original 500 characters limit in Mastodon.
 
 ## Why
 
