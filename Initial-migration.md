@@ -1,10 +1,10 @@
-Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon 3.1.4 to Hometown v1.0.4+3.1.4. Right now we are up to date with Mastodon 3.1.4, so make sure you are running Mastodon 3.1.4 before trying this. And please test in a local development environment or a test server first if at all possible.
+Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon 3.1.5 to Hometown v1.0.4+3.1.5. Right now we are up to date with Mastodon 3.1.5, so make sure you are running Mastodon 3.1.5 before trying this. And please test in a local development environment or a test server first if at all possible.
 
-__RIGHT NOW THIS IS NOT FOR BEGINNERS__. You should be comfortable maintaining Mastodon and updating from one version of Mastodon to another. If you are an instance admin who has upgraded your instance from, say, 2.9.5 up to 3.1.4 over time, you should be familiar with every step of this process.
+__RIGHT NOW THIS IS NOT FOR BEGINNERS__. You should be comfortable maintaining Mastodon and updating from one version of Mastodon to another. If you are an instance admin who has upgraded your instance from, say, 2.9.5 up to 3.1.5 over time, you should be familiar with every step of this process.
 
-Assuming you are running Mastodon 3.1.4 (aka you have the `v3.1.4` tag checked out in git and a `git log` shows your most recent commit is `c9dcc2d39fb5bd945ecd999e50c08a86cce1aa3e` ), the following should work.
+Assuming you are running Mastodon 3.1.5 (aka you have the `v3.1.5` tag checked out in git and a `git log` shows your most recent commit is `661f3f26b041dd6f1f0ea646e55616f7139bb957` ), the following should work.
 
-First, triple-check you're on the v3.1.4 tag:
+First, triple-check you're on the v3.1.5 tag:
 
 ```bash
 git describe --tags
@@ -12,23 +12,23 @@ git describe --tags
 
 The output should be:
 
-`v3.1.4`
+`v3.1.5`
 
 > If you get an error instead, Mastodon probably isn't installed as a Git repo. This can happen if you install Mastodon via downloading a ZIP of the source, or you use something that does that, like Yunohost. Hometown only supports a git-based Mastodon installation.
 
-Next, add the Hometown Github repo as a remote called `hometown` and make a branch off of `v3.1.4` for your new modified installation. Then, switch to that new branch, which right now is identical to 3.1.4.
+Next, add the Hometown Github repo as a remote called `hometown` and make a branch off of `v3.1.5` for your new modified installation. Then, switch to that new branch, which right now is identical to 3.1.5.
 
 ```bash
-git remote add hometown git@github.com:hometown-fork/hometown.git
-git branch hometown-v1.0.4+3.1.4
-git checkout hometown-v1.0.4+3.1.4
+git remote add hometown https://github.com/hometown-fork/hometown.git
+git branch hometown-v1.0.4+3.1.5
+git checkout hometown-v1.0.4+3.1.5
 ```
 
-The next thing we do is fetch and merge the `v1.0.4+3.1.4` tag from the Hometown Github repo and merge it into our current branch.
+The next thing we do is fetch and merge the `v1.0.4+3.1.5` tag from the Hometown Github repo and merge it into our current branch.
 
 ```bash
 git fetch --tags
-git merge v1.0.4+3.1.4
+git merge v1.0.4+3.1.5
 ```
 
 Now we need to run a database migration (replace "production" with your appropriate environment variable):
