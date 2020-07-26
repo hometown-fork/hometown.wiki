@@ -27,7 +27,7 @@ git checkout hometown-v1.0.4+3.1.5
 The next thing we do is fetch and merge the `v1.0.4+3.1.5` tag from the Hometown Github repo and merge it into our current branch.
 
 ```bash
-git fetch --tags
+git fetch hometown
 git merge v1.0.4+3.1.5
 ```
 
