@@ -49,4 +49,4 @@ As of Hometown v1.0.4 (released May 17, 2020), if you use a 3rd party app like [
 
 ## Who
 
-This feature is based on [the work of Renato Lond](https://github.com/tootsuite/mastodon/pull/8427), which is itself based on a feature in the [Mastodon Glitch Edition](https://glitch-soc.github.io/docs/) fork. Third party application interactions were redesigned based on the suggestions of [@lostfictions](https://github.com/lostfictions).
+This feature is based on [the work of Renato Lond](https://github.com/tootsuite/mastodon/pull/8427), which is itself based on a feature in the [Mastodon Glitch Edition](https://glitch-soc.github.io/docs/) fork. Third party application interactions were redesigned based on the suggestions of [@lostfictions](https://github.com/lostfictions). The idea for an emoji triggering a local post comes from Mastodon Glitch Edition, and the idea for it to be a custom emoji called `local_only` comes from [@t54r4n1@mspsocial.net](https://mspsocial.net/@t54r4n1).
