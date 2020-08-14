@@ -34,6 +34,8 @@ Third party apps do not explicitly support local only posting, but there is some
 
 As of Hometown v1.0.5 (released Aug 13, 2020), any post made that contains the custom emoji `:local_only:` will be posted local-only. This is intended to provide a way for people using third-party apps to set specific posts to local-only without having to log in to the main web client. The emoji itself can be whatever the admin wants it to be. On Friend Camp we use a [very unobtrusive dot](https://friend.camp/system/custom_emojis/images/000/051/557/original/f7277ca16db49fc0.png) so as not to clutter things visually, but feel free to choose whatever works best for your local culture.
 
+_Note: even if the specific emoji isn't set, the text `:local_only:` in a post will still trigger this behavior._
+
 ### Sensible defaults
 
 As of Hometown v1.0.4 (released May 17, 2020), if you use a 3rd party app like [Tusky](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky&hl=en_US) or [Pinafore](https://pinafore.social/) or [Toot!](https://apps.apple.com/us/app/toot/id1229021451), local-only posts work as follows:
