@@ -32,7 +32,9 @@ Third party apps do not explicitly support local only posting, but there is some
 
 ### The `:local_only:` emoji
 
-As of Hometown v1.0.5 (released Aug 13, 2020), any post made that contains the custom emoji `:local_only:` will be posted local-only. This is intended to provide a way for people using third-party apps to set specific posts to local-only without having to log in to the main web client. The emoji itself can be whatever the admin wants it to be. On Friend Camp we use a [very unobtrusive dot](https://friend.camp/system/custom_emojis/images/000/051/557/original/f7277ca16db49fc0.png) so as not to clutter things visually, but feel free to choose whatever works best for your local culture.
+As of Hometown v1.0.5 (released Aug 13, 2020), any post made that contains the custom emoji `:local_only:` will be posted local-only. This is intended to provide a way for people using third-party apps to set specific posts to local-only without having to log in to the main web client. The emoji itself can be whatever the admin wants it to be.
+
+On Friend Camp we use a [very unobtrusive dot](https://friend.camp/system/custom_emojis/images/000/051/557/original/f7277ca16db49fc0.png) so as not to clutter things visually, but feel free to choose whatever works best for your local culture. Another nice option is [this icon <img src="https://tinysubversions.com/pics/local_only.png" alt="a broken chain link" height=16>](https://tinysubversions.com/pics/local_only.png) by [@pfx@rage.love](https://rage.love/@pfx).
 
 _Note: even if the specific emoji isn't set, the text `:local_only:` in a post will still trigger this behavior._
 
