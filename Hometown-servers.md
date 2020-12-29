@@ -5,3 +5,4 @@ What follows is a non-exhaustive list of servers running Hometown.
 | [dads.cool](https://dads.cool/about/more) | dads.cool is a Mastodon instance for dads | yes (with review) |
 | [Friend Camp](https://friend.camp/about/more) | A closed server for friends of Darius Kazemi | no |
 | [Rage.love](https://rage.love/about/more) | Generalist instance with a strong focus on community standards. No TERF, no SWERF, no Nazi, no Centrist. | yes (with review) |
+| [MSP Social.net](https://mspsocial.net/about/more) | A community centered on the Twin Cities of Minneapolis and St. Paul, Minnesota, and their surrounding region. Predominantly queer with a focus on urban and social justice issues. | yes ([by request](https://mspsocial.net/about)) |
