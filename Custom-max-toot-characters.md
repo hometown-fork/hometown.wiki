@@ -22,7 +22,7 @@ exit
 
 Then restart Hometown:
 ```
-sudo systemctl restart mastodon-streaming.service mastodon-sidekiq.streaming mastodon-web.streaming
+sudo systemctl restart mastodon-streaming.service mastodon-sidekiq.service mastodon-web.service
 ```
 
 ## Who
