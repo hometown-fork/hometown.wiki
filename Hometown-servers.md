@@ -6,6 +6,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 | [Friend Camp](https://friend.camp/about/more) | A closed server for friends of Darius Kazemi | no |
 | [Rage.love](https://rage.love/about/more) | Generalist instance with a strong focus on community standards. No TERF, no SWERF, no Nazi, no Centrist. | yes (with review) |
 | [MSP Social.net](https://mspsocial.net/about/more) | A community centered on the Twin Cities of Minneapolis and St. Paul, Minnesota, and their surrounding region. Predominantly queer with a focus on urban and social justice issues. | yes ([by request](https://mspsocial.net/about)) |
-|[Weirder Earth](https://weirder.earth) | A community that skews thoughtful and weird. Everyone who abides by the code of conduct is welcome, thoughtful weirdos most of all! :) | yes (with review) |
-|[post.lurk.org](https://post.lurk.org) | post.lurk.org is an instance for discussions around cultural freedom, experimental, new media art, net and computational culture, and things like that. It is part of the family of artist-run infrastructures of lurk.org | yes (with review) |
-|[emodykes.club](https://emodykes.club) | A small fediverse instance dedicated to dykes, fags & queers. 🖤 | yes |
+|[Weirder Earth](https://weirder.earth/about) | A community that skews thoughtful and weird. Everyone who abides by the code of conduct is welcome, thoughtful weirdos most of all! :) | yes (with review) |
+|[post.lurk.org](https://post.lurk.org/about) | post.lurk.org is an instance for discussions around cultural freedom, experimental, new media art, net and computational culture, and things like that. It is part of the family of artist-run infrastructures of lurk.org | yes (with review) |
+|[emodykes.club](https://emodykes.club/about) | A small fediverse instance dedicated to dykes, fags & queers. 🖤 | yes |
+|[Aus GLAM Space](https://ausglam.space/about) | Primarily for Australasian Galleries, Libraries, Archives, Museums and Records (GLAMR) people, and anyone else who wants to hang out with them. | yes (with review) |
