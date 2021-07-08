@@ -10,3 +10,4 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[post.lurk.org](https://post.lurk.org/about) | post.lurk.org is an instance for discussions around cultural freedom, experimental, new media art, net and computational culture, and things like that. It is part of the family of artist-run infrastructures of lurk.org | yes (with review) |
 |[Aus GLAM Space](https://ausglam.space/about) | Primarily for Australasian Galleries, Libraries, Archives, Museums and Records (GLAMR) people, and anyone else who wants to hang out with them. | yes (with review) |
 |[SmallCamp](https://smallcamp.art) | A community that offers a safe space for people to share their personal lives online (again). | yes (with invite or review) |
+|[pagan.plus](https://pagan.plus/about) | A place for serious content to casual interest, discussions, practices, and all things pagan, heathen, and witchy; nature, magic, and self discovery and growth. | yes (with review) |
