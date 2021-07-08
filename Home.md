@@ -10,6 +10,10 @@ __Hometown__ is a light weight fork of Mastodon. This fork is based on the princ
 
 For more information, check out our README on our [Github repository landing page](https://github.com/hometown-fork/hometown).
 
+# Finding a server to join
+
+Are you looking for a server to join? Check out our [list of Hometown servers](https://github.com/hometown-fork/hometown/wiki/Hometown-servers).
+
 # Installing
 
 You can find the latest Hometown release on [our releases page](https://github.com/hometown-fork/hometown/releases/). Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
