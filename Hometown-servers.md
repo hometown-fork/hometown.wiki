@@ -11,3 +11,4 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[Aus GLAM Space](https://ausglam.space/about) | Primarily for Australasian Galleries, Libraries, Archives, Museums and Records (GLAMR) people, and anyone else who wants to hang out with them. | yes (with review) |
 |[SmallCamp](https://smallcamp.art) | A community that offers a safe space for people to share their personal lives online (again). | yes (with invite or review) |
 |[pagan.plus](https://pagan.plus/about) | A place for serious content to casual interest, discussions, practices, and all things pagan, heathen, and witchy; nature, magic, and self discovery and growth. | yes (with review) |
+|[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
