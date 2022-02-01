@@ -12,7 +12,7 @@ Reading more content types also helps make the fediverse better. ActivityPub sup
 
 Click on this GIF for a brief video demo:
 
-<img src="https://tinysubversions.com/pics/hometown-article.gif" alt="Video demo of someone clicking 'read article' on an incoming article post, which then renders a full article.">
+<a href="https://tinysubversions.com/pics/hometown-article.gif"><img src="https://tinysubversions.com/pics/hometown-article.gif" alt="Video demo of someone clicking 'read article' on an incoming article post, which then renders a full article."></a>
 
 ## Who
 
