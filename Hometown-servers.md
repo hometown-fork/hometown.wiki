@@ -14,3 +14,5 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 |[frog.camp](https://frog.camp/about) | Just a place for frogs on the internet. | yes (with review) |
 |[avantwhatever.org](https://avantwhatever.org/about) | Meeting, discussion and sharing space for those working critically and creatively with experimental digital sound, art and design, especially listening, technology, ecologies, capitalism and living through and beyond all of these. Hosted in Singapore, on Malay land, in a data center powered with 100% renewable energy. | yes (with review) |
+|[ubuntu.buzz](https://ubuntu.buzz/about) | Ubuntu.buzz is a community created and managed by a black femme to connect with people and learn from each other. | yes (with review) |
+|[WriteOut.Ink](https://writeout.ink/about/more) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
