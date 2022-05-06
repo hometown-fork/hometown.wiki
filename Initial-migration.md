@@ -20,15 +20,15 @@ Next, add the Hometown Github repo as a remote called `hometown` and make a bran
 
 ```bash
 git remote add hometown https://github.com/hometown-fork/hometown.git
-git branch hometown-v1.0.5+3.4.6
-git checkout hometown-v1.0.5+3.4.6
+git branch hometown-v1.0.5+3.5.2
+git checkout hometown-v1.0.5+3.5.2
 ```
 
 The next thing we do is fetch and merge the `v1.0.5+3.5.2` tag from the Hometown Github repo and merge it into our current branch.
 
 ```bash
 git fetch hometown
-git merge v1.0.5+3.4.6
+git merge v1.0.5+3.5.2
 ```
 
 Now we need to run a database migration (replace "production" with your appropriate environment variable):
