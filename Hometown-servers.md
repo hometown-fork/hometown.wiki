@@ -1,8 +1,8 @@
 What follows is a non-exhaustive list of servers running Hometown.
 
- * [https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#general-servers](General servers)
- * [https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#topic-based-servers](Topic-based servers)
- * [https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#geographic-community-servers-city-country-etc](Geographic community servers (city, country etc.))
+* [General servers](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#general-servers)
+* [Topic-based servers](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#topic-based-servers)
+* [Geographic community servers (city, country, etc.)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#geographic-community-servers-city-country-etc)
 
 # General servers
 
