@@ -4,7 +4,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 * [Topic-based servers](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#topic-based-servers)
 * [Geographic community servers (city, country, etc.)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#geographic-community-servers-city-country-etc)
 
-# General servers
+# General servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
 | Server | Description from About page | Accepting new users?
 | --- | --- | --- |
@@ -16,7 +16,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
 
-# Topic-based servers
+# Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
 | Server | Description from About page | Accepting new users?
 | --- | --- | --- |
@@ -29,7 +29,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[WriteOut.Ink](https://writeout.ink/about/) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
 |[digipres.club](https://digipres.club/about) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club.| yes (with review) |
 
-# Geographic community servers (city, country, etc)
+# Geographic community servers (city, country, etc) [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
 | Server | Description from About page | Accepting new users?
 | --- | --- | --- |
