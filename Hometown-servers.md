@@ -2,10 +2,11 @@ What follows is a non-exhaustive list of servers running Hometown.
 
 | Server | Description from About page | Accepting new users?
 | --- | --- | --- |
-| [dads.cool](https://dads.cool/about/more) | dads.cool is a Mastodon instance for dads | yes (with review) |
-| [Friend Camp](https://friend.camp/about/more) | A closed server for friends of Darius Kazemi | no |
-| [Rage.love](https://rage.love/about/more) | Generalist instance with a strong focus on community standards. No TERF, no SWERF, no Nazi, no Centrist. | yes (with review) |
-| [MSP Social.net](https://mspsocial.net/about/more) | A community centered on the Twin Cities of Minneapolis and St. Paul, Minnesota, and their surrounding region. Predominantly queer with a focus on urban and social justice issues. | yes ([by request](https://mspsocial.net/about)) |
+| [dads.cool](https://dads.cool/about/) | dads.cool is a Mastodon instance for dads | yes (with review) |
+| [cooler.mom](https://cooler.mom/about/) | cooler.mom is a Mastodon instance for moms! | yes (with review |
+| [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
+| [Rage.love](https://rage.love/about/) | Generalist instance with a strong focus on community standards. No TERF, no SWERF, no Nazi, no Centrist. | yes (with review) |
+| [MSP Social.net](https://mspsocial.net/about/) | A community centered on the Twin Cities of Minneapolis and St. Paul, Minnesota, and their surrounding region. Predominantly queer with a focus on urban and social justice issues. | yes ([by request](https://mspsocial.net/about)) |
 |[Weirder Earth](https://weirder.earth/about) | A community that skews thoughtful and weird. Everyone who abides by the code of conduct is welcome, thoughtful weirdos most of all! :) | yes (with review) |
 |[post.lurk.org](https://post.lurk.org/about) | post.lurk.org is an instance for discussions around cultural freedom, experimental, new media art, net and computational culture, and things like that. It is part of the family of artist-run infrastructures of lurk.org | yes (with review) |
 |[Aus GLAM Space](https://ausglam.space/about) | Primarily for Australasian Galleries, Libraries, Archives, Museums and Records (GLAMR) people, and anyone else who wants to hang out with them. | yes (with review) |
@@ -15,5 +16,6 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[frog.camp](https://frog.camp/about) | Just a place for frogs on the internet. | yes (with review) |
 |[avantwhatever.org](https://avantwhatever.org/about) | Meeting, discussion and sharing space for those working critically and creatively with experimental digital sound, art and design, especially listening, technology, ecologies, capitalism and living through and beyond all of these. Hosted in Singapore, on Malay land, in a data center powered with 100% renewable energy. | yes (with review) |
 |[ubuntu.buzz](https://ubuntu.buzz/about) | Ubuntu.buzz is a community created and managed by a black femme to connect with people and learn from each other. | yes (with review) |
-|[WriteOut.Ink](https://writeout.ink/about/more) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
-|[digipres.club](https://digipres.club) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club.| yes (with review) |
+|[WriteOut.Ink](https://writeout.ink/about/) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
+|[digipres.club](https://digipres.club/about) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club.| yes (with review) |
+|[bigshoulders.city](https://bigshoulders.city/about) | bigshoulders.city is a Mastodon instance for Chicagoans current, former, and future. | yes (with review) |
