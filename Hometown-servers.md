@@ -15,6 +15,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[ubuntu.buzz](https://ubuntu.buzz/about) | Ubuntu.buzz is a community created and managed by a black femme to connect with people and learn from each other. | yes (with review) |
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
+| [ratmilk.coffee](https://ratmilk.coffee/) | Ratmilk.coffee is a hometown instance for friends of Never Angeline North | no |
 
 # Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
