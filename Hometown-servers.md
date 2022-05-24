@@ -28,7 +28,8 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[pagan.plus](https://pagan.plus/about) | A place for serious content to casual interest, discussions, practices, and all things pagan, heathen, and witchy; nature, magic, and self discovery and growth. | yes (with review) |
 |[avantwhatever.org](https://avantwhatever.org/about) | Meeting, discussion and sharing space for those working critically and creatively with experimental digital sound, art and design, especially listening, technology, ecologies, capitalism and living through and beyond all of these. Hosted in Singapore, on Malay land, in a data center powered with 100% renewable energy. | yes (with review) |
 |[WriteOut.Ink](https://writeout.ink/about/) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
-|[digipres.club](https://digipres.club/about) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club.| yes (with review) |
+|[digipres.club](https://digipres.club/about) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club. | yes (with review) |
+|[assemblag.es](https://assemblag.es/about) | assemblag.es is a Mastodon instance for people interested in thinking creatively and critically about technology, in the broadest sense. The only requirement is that you keep to the code of conduct! | yes (with review) |
 
 # Geographic community servers (city, country, etc) [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
