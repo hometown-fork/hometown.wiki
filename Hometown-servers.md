@@ -36,4 +36,4 @@ What follows is a non-exhaustive list of servers running Hometown.
 | --- | --- | --- |
 | [MSP Social.net](https://mspsocial.net/about/) | A community centered on the Twin Cities of Minneapolis and St. Paul, Minnesota, and their surrounding region. Predominantly queer with a focus on urban and social justice issues. | yes ([by request](https://mspsocial.net/about)) |
 |[bigshoulders.city](https://bigshoulders.city/about) | bigshoulders.city is a Mastodon instance for Chicagoans current, former, and future. | yes (with review) |
-|[onewilshire.la](https://onewilshire.la/about) | one wilshire, a home for los angeles, where everything ends up  | yes |
+|[onewilshire.la](https://onewilshire.la/about) | one wilshire, a home for los angeles, where everything ends up  | yes (with review) |
