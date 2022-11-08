@@ -29,6 +29,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[WriteOut.Ink](https://writeout.ink/about/) | WriteOut is a small instance for writers to form connections and improve in our craft.| yes (by invite) |
 |[digipres.club](https://digipres.club/about) | digipres.club is a space for folks interested in productive conversations about digital preservation. If you enjoy talking about how to do memory work with computers, or even with cardboard boxes of old photos, you belong with us on digipres.club. | yes (with review) |
 |[assemblag.es](https://assemblag.es/about) | assemblag.es is a Mastodon instance for people interested in thinking creatively and critically about technology, in the broadest sense. The only requirement is that you keep to the code of conduct! | yes (with review) |
+|[hcommons.social](https://hcommons.social/about) | hcommons.social is a microblogging network supporting scholars and practitioners across the humanities and around the world. | yes (with review) |
 
 # Geographic community servers (city, country, etc) [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
