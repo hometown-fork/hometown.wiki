@@ -32,6 +32,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[assemblag.es](https://assemblag.es/about) | assemblag.es is a Mastodon instance for people interested in thinking creatively and critically about technology, in the broadest sense. The only requirement is that you keep to the code of conduct! | yes (with review) |
 |[hcommons.social](https://hcommons.social/about) | hcommons.social is a microblogging network supporting scholars and practitioners across the humanities and around the world. | yes (with review) |
 |[flipping.rocks](https://flipping.rocks/about) | A cozy online home for arthropod enthusiasts, fungi fans, herpers, and other lovers of weird little creatures. | yes (with review) |
+|[merveilles.town](https://merveilles.town/about) | Revel in the marvels of the universe. We are a collective of forward-thinking individuals who strive to better ourselves and our surroundings through constant creation. We express ourselves through music, art, games, and writing. We also put great value in play. A warm welcome to any like-minded people who feel these ideals resonate with them. | yes (by invite) |
 
 # Geographic community servers (city, country, etc) [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
