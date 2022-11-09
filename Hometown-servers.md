@@ -14,7 +14,6 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[frog.camp](https://frog.camp/about) | Just a place for frogs on the internet. | yes (with review) |
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
-| [ratmilk.coffee](https://ratmilk.coffee/) | Ratmilk.coffee is a hometown instance for friends of Never Angeline North | no |
 
 # Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
