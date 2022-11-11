@@ -1,4 +1,4 @@
-__Hometown__ is a light weight fork of Mastodon. This fork is based on the principle of: minimum code change for maximum user experience change.
+__Hometown__ is a fork of Mastodon that makes small but impactful tweaks to Mastodon. This fork strives for minimum code change for maximum user experience change.
 
 [Hometown v1.0.5](https://github.com/hometown-fork/hometown/releases/v1.0.5%2B3.3.0) has a few key differences from Mastodon.
 
