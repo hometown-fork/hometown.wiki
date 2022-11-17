@@ -28,7 +28,9 @@ In your Preferences menu, under "Other", there is an option that says "__Allow m
 
 ## Note on 3rd party apps
 
-Third party apps do not explicitly support local only posting, but there is some default behavior that gets around it.
+Most third party apps do not explicitly support local only posting, but there is some default behavior that gets around it.
+
+One iOS app that I am aware of supports local-only posting: [Tusker](https://vaccor.space/tusker/). It's still in beta but you can click "join the beta" on their website to get your hands on it!
 
 ### The `:local_only:` emoji
 
