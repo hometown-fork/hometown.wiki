@@ -1,4 +1,4 @@
-Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon 3.5.5 to Hometown v1.0.7+3.5.5. Right now we are up to date with Mastodon 3.5.5, so make sure you are running Mastodon 3.5.5 before trying this. And please test in a local development environment or a test server first if at all possible.
+Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon 3.5.5 to Hometown v1.0.7+3.5.5. Right now we are up to date with Mastodon 3.5.5, so __make sure you are running Mastodon 3.5.5 before trying this__. There are [Mastodon installation instructions here](https://docs.joinmastodon.org/user/run-your-own/). And please test in a local development environment or a test server first if at all possible.
 
 __THIS IS NOT FOR BEGINNERS__. You should be comfortable maintaining Mastodon and updating from one version of Mastodon to another. If you are an instance admin who has upgraded your instance from, say, 2.9.5 up to 3.5.5 over time, you should be familiar with every step of this process.
 
