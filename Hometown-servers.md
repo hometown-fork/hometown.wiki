@@ -15,6 +15,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
 | [petrous.vislae.town](https://petrous.vislae.town/about) | It's just Binder's place. If you don't know who that is, you're probably in the wrong place. | yes (with review) |
+| [RealSocial.Life](https://realsocial.life/about/) | An authentic, moderated, friendly community for real humans. | yes (with review) |
 
 
 # Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
