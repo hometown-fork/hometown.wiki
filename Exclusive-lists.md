@@ -8,6 +8,12 @@ Also, if Hometown is going to be [a universal reader](https://github.com/hometow
 
 This feature is especially powerful when combined with the Mastodon "advanced web interface", which is the Tweetdeck-style multi-column layout that used to be the default Mastodon layout. (Now you need to enable it in your user preferences.)
 
+Other notes on exclusive lists:
+
+* You can add yourself to an exclusive list, and your posts will be visible in the list, but doing so does not remove yourself from your Home timeline
+* The same account can be on any number of exclusive or non-exclusive lists.
+* If someone is on an exclusive list, this excludes them from the Home timeline, but not from other lists, or the Local or Federated timelines, or search results. It only affects visibility on the Home timeline!
+
 ## How
 
 When you choose "Edit list", which is the interface where you add accounts to a list, there is now a toggle labeled "Exclusive?" Turn the toggle on and hit the "check" to make your list into an exclusive list.
