@@ -10,6 +10,8 @@ __Hometown__ is a fork of Mastodon that makes small but impactful tweaks to Mast
 
 For more information, check out our README on our [Github repository landing page](https://github.com/hometown-fork/hometown).
 
+If you would like general information about how to use Mastodon, rather than Hometown's specific features above, please [check out the Mastodon documentation](https://docs.joinmastodon.org/).
+
 # Finding a server to join
 
 Are you looking for a server to join? Check out our [list of Hometown servers](https://github.com/hometown-fork/hometown/wiki/Hometown-servers).
