@@ -1,4 +1,4 @@
-Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon 3.5.5 to Hometown v1.0.7+3.5.5. Right now we are up to date with Mastodon 3.5.5, so __make sure you are running Mastodon 3.5.5 before trying this__. There are [Mastodon installation instructions here](https://docs.joinmastodon.org/user/run-your-own/). And please test in a local development environment or a test server first if at all possible.
+Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon `v3.5.5` to Hometown `v3.5.5+hometown-1.08`. Right now we are up to date with Mastodon 3.5.5, so __make sure you are running Mastodon 3.5.5 before trying this__. There are [Mastodon installation instructions here](https://docs.joinmastodon.org/user/run-your-own/). And please test in a local development environment or a test server first if at all possible.
 
 __THIS IS NOT FOR BEGINNERS__. You should be comfortable maintaining Mastodon and updating from one version of Mastodon to another. If you are an instance admin who has upgraded your instance from, say, 2.9.5 up to 3.5.5 over time, you should be familiar with every step of this process.
 
@@ -20,15 +20,15 @@ Next, add the Hometown Github repo as a remote called `hometown` and make a bran
 
 ```bash
 git remote add hometown https://github.com/hometown-fork/hometown.git
-git branch hometown-v1.0.7+3.5.5
-git checkout hometown-v1.0.7+3.5.5
+git branch hometown-v1.0.8
+git checkout hometown-v1.0.8
 ```
 
-The next thing we do is fetch and merge the `v1.0.7+3.5.5` tag from the Hometown Github repo and merge it into our current branch.
+The next thing we do is fetch and merge the `v3.5.5+hometown-1.0.8` tag from the Hometown Github repo and merge it into our current branch.
 
 ```bash
 git fetch hometown
-git merge v1.0.7+3.5.5
+git merge v3.5.5+hometown-1.0.8
 ```
 
 Now we need to run `bundle install` again, and then a database migration (replace "production" with your appropriate environment variable):
@@ -46,4 +46,6 @@ Next precompile your static assets:
 RAILS_ENV=production bundle exec rails assets:precompile
 ```
 
-And restart your Mastodon services. That should be everything! You can tell if it's working (aside from lack of error messages) if you see a message in the "getting started" footer linking to the Hometown source code.
+And restart your Mastodon services. That should be everything! You can tell if it's working (aside from lack of error messages) if you see a message in the "getting started" footer linking to the Hometown source code:
+
+![image](https://user-images.githubusercontent.com/266454/205508667-306db83b-0916-459a-8537-890f52852bc1.png)
