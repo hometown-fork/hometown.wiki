@@ -1,6 +1,1 @@
-This is just a scratchpad at the moment, nothing definitive here but it's a good place for me to keep notes on changes I'm planning to incorporate.
-
-* Alt text for profile pics
-
-* Merge this https://github.com/mastodon/mastodon/pull/15664
-
+This used to contain notes for future versions, but now you should just [check the milestones page](https://github.com/hometown-fork/hometown/milestones) to see what is coming down the line. Also [the projects page](https://github.com/hometown-fork/hometown/projects?query=is%3Aopen) will have whatever is actively planned for the immediate next release along with the status of each issue.
