@@ -19,3 +19,9 @@ Are you looking for a server to join? Check out our [list of Hometown servers](h
 # Installing
 
 You can find the latest Hometown release on [our releases page](https://github.com/hometown-fork/hometown/releases/). Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
+
+# Contributing
+
+I plan to add more contribution guides, but for now we have this, because people have asked for it.
+
+ * [How to merge upstream Mastodon into Hometown](https://github.com/hometown-fork/hometown/wiki/How-to-merge-upstream-Mastodon-into-Hometown) (partial guide for now, sorry!)
