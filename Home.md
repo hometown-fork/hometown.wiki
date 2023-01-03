@@ -1,12 +1,15 @@
 __Hometown__ is a fork of Mastodon that makes small but impactful tweaks to Mastodon. This fork strives for minimum code change for maximum user experience change.
 
-[Hometown v1.0.8](https://github.com/hometown-fork/hometown/releases/v3.5.5+hometown-1.0.8) has a few key differences from Mastodon.
+[Hometown v1.1.0](https://github.com/hometown-fork/hometown/releases/v4.0.2+hometown-1.1.0) has a few key differences from Mastodon.
 
 - [Local only posting](https://github.com/hometown-fork/hometown/wiki/Local-only-posting) (aka posts that never federate)
 - [In-line reading of full articles](https://github.com/hometown-fork/hometown/wiki/More-content-types) behind a cut for length
 - [Exclusive lists](https://github.com/hometown-fork/hometown/wiki/Exclusive-lists) which let you follow accounts without them clogging up your home timeline
 - [Themes](https://github.com/hometown-fork/Hometown/wiki/Themes) of a pastel variety!
 - [Custom max toot characters](https://github.com/hometown-fork/hometown/wiki/Custom-max-toot-characters) to change the default 500 characters limits imposed by Mastodon
+- An improved mobile web experience (page coming soon)
+- More privacy controls for admins (page coming soon)
+- Indicators for missing descriptive text on all media in all timelines (page coming soon)
 
 For more information, check out our README on our [Github repository landing page](https://github.com/hometown-fork/hometown).
 
