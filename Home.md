@@ -23,6 +23,8 @@ Are you looking for a server to join? Check out our [list of Hometown servers](h
 
 You can find the latest Hometown release on [our releases page](https://github.com/hometown-fork/hometown/releases/). Please see the [[Initial migration]] page for instructions on migrating from Mastodon to Hometown.
 
+If you are installing Hometown from scratch, rather than starting with Mastodon, I _highly_ recommend this very detailed technical guide. It is for Hometown v1.0.8 but then you can upgrade to the latest Hometown from there: https://n00q.net/articles/guide-mastodon-hometown/#configure-linode-dns-with-mailgun-s-settings
+
 # Contributing
 
 I plan to add more contribution guides, but for now we have this, because people have asked for it.
