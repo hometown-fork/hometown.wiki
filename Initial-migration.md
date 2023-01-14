@@ -1,4 +1,4 @@
-Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon `v4.0.2` to Hometown `v4.0.2+hometown-1.1.0`. Right now we are up to date with Mastodon 4.0.2, so __make sure you are running Mastodon 4.0.2 before trying this__. There are [Mastodon installation instructions here](https://docs.joinmastodon.org/user/run-your-own/). And please test in a local development environment or a test server first if at all possible.
+Hello! This is a guide to help you migrate from Mastodon to Hometown. This guide shows you how to migrate from Mastodon `v4.0.2` to Hometown `v4.0.2+hometown-1.1.1`. Right now we are up to date with Mastodon 4.0.2, so __make sure you are running Mastodon 4.0.2 before trying this__. There are [Mastodon installation instructions here](https://docs.joinmastodon.org/user/run-your-own/). And please test in a local development environment or a test server first if at all possible.
 
 __THIS IS NOT FOR BEGINNERS__. You should be comfortable maintaining Mastodon and updating from one version of Mastodon to another. If you are an instance admin who has upgraded your instance from, say, 2.9.5 up to 3.5.5 over time, you should be familiar with every step of this process.
 
@@ -20,15 +20,15 @@ Next, add the Hometown Github repo as a remote called `hometown` and make a bran
 
 ```bash
 git remote add hometown https://github.com/hometown-fork/hometown.git
-git branch hometown-v1.1.0
-git checkout hometown-v1.1.0
+git branch hometown-v1.1.1
+git checkout hometown-v1.1.1
 ```
 
-The next thing we do is fetch and merge the `v4.0.2+hometown-1.1.0` tag from the Hometown Github repo and merge it into our current branch.
+The next thing we do is fetch and merge the `v4.0.2+hometown-1.1.1` tag from the Hometown Github repo and merge it into our current branch.
 
 ```bash
 git fetch hometown
-git merge v4.0.2+hometown-1.1.0
+git merge v4.0.2+hometown-1.1.1
 ```
 
 Now we need to run `bundle install` again, and then a database migration (replace "production" with your appropriate environment variable):
