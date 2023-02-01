@@ -16,6 +16,7 @@ What follows is a non-exhaustive list of servers running Hometown.
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
 | [petrous.vislae.town](https://petrous.vislae.town/about) | It's just Binder's place. If you don't know who that is, you're probably in the wrong place. | yes (with review) |
 | [RealSocial.Life](https://realsocial.life/about/) | An authentic, moderated, friendly community for real humans. | yes (with review) |
+| [Tidy Camp](https://tidy.camp/about/) | A little home server running at a remote location, in the Jura Mountains. In an old, small house made of rocks and wooden beams. | yes (with review) |
 
 
 # Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
