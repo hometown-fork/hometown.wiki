@@ -16,8 +16,6 @@ What follows is a non-exhaustive list of servers running Hometown.
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
 | [petrous.vislae.town](https://petrous.vislae.town/about) | It's just Binder's place. If you don't know who that is, you're probably in the wrong place. | yes (with review) |
 | [RealSocial.Life](https://realsocial.life/about/) | An authentic, moderated, friendly community for real humans. | yes (with review) |
-| [Tidy Camp](https://tidy.camp/about/) | A little home server running at a remote location, in the Jura Mountains. In an old, small house made of rocks and wooden beams. | yes (with review) |
-
 
 # Topic-based servers [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
@@ -35,6 +33,8 @@ What follows is a non-exhaustive list of servers running Hometown.
 |[hcommons.social](https://hcommons.social/about) | hcommons.social is a microblogging network supporting scholars and practitioners across the humanities and around the world. | yes (with review) |
 |[flipping.rocks](https://flipping.rocks/about) | A cozy online home for arthropod enthusiasts, fungi fans, herpers, and other lovers of weird little creatures. | yes (with review) |
 |[merveilles.town](https://merveilles.town/about) | Revel in the marvels of the universe. We are a collective of forward-thinking individuals who strive to better ourselves and our surroundings through constant creation. We express ourselves through music, art, games, and writing. We also put great value in play. A warm welcome to any like-minded people who feel these ideals resonate with them. | yes (by invite) |
+|[giantheart.social](https://giantheart.social/about) | A safe space to share your poems and the stories behind them.
+We're based in the Caribbean, have a little radio station, and a 5000 character limit so that you can post longer poems. | yes (by invite) |
 
 # Geographic community servers (city, country, etc) [(↑)](https://github.com/hometown-fork/hometown/wiki/Hometown-servers/#)
 
