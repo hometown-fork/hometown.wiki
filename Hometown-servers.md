@@ -10,7 +10,6 @@ What follows is a non-exhaustive list of servers running Hometown.
 | --- | --- | --- |
 | [Rage.love](https://rage.love/about/) | Generalist instance with a strong focus on community standards. No TERF, no SWERF, no Nazi, no Centrist. | yes (with review) |
 |[Weirder Earth](https://weirder.earth/about) | A community that skews thoughtful and weird. Everyone who abides by the code of conduct is welcome, thoughtful weirdos most of all! :) | yes (with review) |
-|[SmallCamp](https://smallcamp.art) | A community that offers a safe space for people to share their personal lives online (again). | no |
 |[frog.camp](https://frog.camp/about) | Just a place for frogs on the internet. | yes (with review) |
 |[alfazema.club](https://alfazema.club/about) | A generalist instance, focusing on friendly discussions, tech, with no space for bigotry. Opened to latinx folks (brazilian admin). | yes (with review) |
 | [Friend Camp](https://friend.camp/about/) | A closed server for friends of Darius Kazemi | no |
