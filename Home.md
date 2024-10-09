@@ -9,7 +9,6 @@ __Hometown__ is a fork of Mastodon that makes small but impactful tweaks to Mast
 - [Custom max toot characters](https://github.com/hometown-fork/hometown/wiki/Custom-max-toot-characters) to change the default 500 characters limits imposed by Mastodon
 - An improved mobile web experience (page coming soon)
 - More privacy controls for admins (page coming soon)
-- Indicators for missing descriptive text on all media in all timelines (page coming soon)
 
 For more information, check out our README on our [Github repository landing page](https://github.com/hometown-fork/hometown).
 
